@@ -1,7 +1,7 @@
 """Ties the services together."""
-from src.notification_service import payment_message
-from src.payment_service import charge
-from src.user_service import create_user
+from notification_service import payment_message
+from payment_service import charge
+from user_service import create_user
 
 
 def run():

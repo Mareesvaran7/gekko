@@ -1,4 +1,4 @@
-from src.user_service import create_user, get_user
+from user_service import create_user, get_user
 
 
 def test_create_user_normalizes_email():

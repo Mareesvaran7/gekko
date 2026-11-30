@@ -1,6 +1,6 @@
 """Charge users."""
-from src.user_service import get_user
-from src.utils import format_amount, make_id
+from user_service import get_user
+from utils import format_amount, make_id
 
 
 def charge(user_id, amount):

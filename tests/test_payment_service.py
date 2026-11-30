@@ -1,7 +1,7 @@
 import pytest
 
-from src.payment_service import charge
-from src.user_service import create_user
+from payment_service import charge
+from user_service import create_user
 
 
 def test_charge_returns_receipt():

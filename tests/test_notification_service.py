@@ -1,4 +1,4 @@
-from src.notification_service import payment_message
+from notification_service import payment_message
 
 
 def test_payment_message():
