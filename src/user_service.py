@@ -11,6 +11,6 @@ def create_user(name, email):
     return user
 
 
-def get_user(user_id):
+def find_user(user_id):
     """Return the user with this id, or None."""
     return _users.get(user_id)
