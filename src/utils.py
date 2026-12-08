@@ -6,6 +6,10 @@ def normalize_email(email):
     return email.strip().lower()
 
 
+def normalize_phone(phone):
+    return "".join(c for c in phone if c.isdigit())
+
+
 def format_amount(amount):
     """Format a money amount with two decimals."""
     return f"{amount:.2f}"
