@@ -6,9 +6,13 @@ def normalize_email(email):
     return email.strip().lower()
 
 
-def format_amount(amount):
-    """Format a money amount with two decimals."""
-    return f"{amount:.2f}"
+def format_amount(amount, currency):
+    """Format a money amount with its currency and two decimals."""
+    return f"{currency} {amount:.2f}"
+
+
+def default_currency():
+    return "USD"
 
 
 def make_id(prefix, number):
