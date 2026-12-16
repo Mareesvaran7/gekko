@@ -14,3 +14,10 @@ def format_amount(amount):
 def make_id(prefix, number):
     """Build an id such as 'user-1'."""
     return f"{prefix}-{number}"
+
+
+PROMOS = {"SAVE10": 10}
+
+
+def percent_off(amount, percent):
+    return round(amount * percent / 100, 2)
