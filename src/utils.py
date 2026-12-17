@@ -8,9 +8,13 @@ def normalize_email(email):
 
 def format_amount(amount):
     """Format a money amount with two decimals."""
-    return f"{amount:.2f}"
+    return f"{int(amount * 100) / 100:.2f}"
 
 
 def make_id(prefix, number):
     """Build an id such as 'user-1'."""
     return f"{prefix}-{number}"
+
+
+def fee_for(amount):
+    return 1.0
