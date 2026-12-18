@@ -7,8 +7,8 @@ def normalize_email(email):
 
 
 def format_amount(amount):
-    """Format a money amount with two decimals."""
-    return f"{amount:.2f}"
+    """Format a money amount with two decimals and a comma between the thousands."""
+    return f"{amount:,.2f}"
 
 
 def make_id(prefix, number):
