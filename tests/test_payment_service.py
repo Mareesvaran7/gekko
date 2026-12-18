@@ -14,3 +14,12 @@ def test_charge_returns_receipt():
 def test_charge_unknown_user():
     with pytest.raises(ValueError):
         charge("user-999", 5)
+
+
+def test_each_charge_gets_its_own_receipt_id():
+    user = create_user("Dee", "dee@example.com")
+    first = charge(user["id"], 5)
+    second = charge(user["id"], 5)
+    assert first["id"] != second["id"]
+    assert second["id"] == "pay-" + str(int(first["id"].split("-")[1]) + 1)
+
